@@ -5,6 +5,10 @@ using UnityEngine.InputSystem;
 
 public class TwinBee : MonoBehaviour
 {
+    [Header("Properties")]
+    [SerializeField] private int lives = 3;
+    [SerializeField] private GameOverController gameOverController;
+
     [Header("Shot")]
     [SerializeField] private GameObject shotPrefab;
     [SerializeField] private Transform shotPosition;
@@ -58,7 +62,7 @@ public class TwinBee : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        if(mustShot)
+        if(mustShot && lives > 0)
         {            
             Instantiate(shotPrefab, shotPosition.position, Quaternion.identity );
             mustShot = false;
@@ -72,7 +76,20 @@ public class TwinBee : MonoBehaviour
         //    Debug.Log("Shot");
         //}
     }
-    
+    public void TakeDamage()
+    {
+        if (lives <= 0)
+        {            
+            return;
+        }
+
+        lives--;
+        if (lives == 0)
+        {
+            gameOverController.ShowPanelGameOver();
+        }
+        //Debug.Log($"Vidas restantes: {lives}");
+    }
     private void OnDisable()
     {
         // Disable the input actions when the script is disabled
