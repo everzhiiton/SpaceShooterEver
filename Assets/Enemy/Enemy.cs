@@ -42,8 +42,13 @@ public class Enemy : MonoBehaviour
 
     private void OnTriggerEnter2D(Collider2D other)
     {
-        if (other.CompareTag("PlayerShot")) //veo si el objeto que colisiona es el player o la bala del player que tienen el mismo tag
+        if (other.CompareTag("Player") && other.TryGetComponent<TwinBee>(out var player))
         {
+            player.TakeDamage();
+            Destroy(gameObject);
+        }
+        if (other.CompareTag("PlayerShot")) //veo si el objeto que colisiona es el player o la bala del player que tienen el mismo tag
+        {            
             Destroy(gameObject);
         }
     }

@@ -7,7 +7,11 @@ public class TwinBee : MonoBehaviour
 {
     [Header("Properties")]
     [SerializeField] private int lives = 3;
+    [SerializeField] private LivesDisplay livesDisplay;
     [SerializeField] private GameOverController gameOverController;
+
+    [Header("Animation")]
+    [SerializeField] private Animator playerAnimator;
 
     [Header("Shot")]
     [SerializeField] private GameObject shotPrefab;
@@ -56,7 +60,7 @@ public class TwinBee : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        
+        livesDisplay.UpdateHearts(lives);
     }
 
     // Update is called once per frame
@@ -84,6 +88,8 @@ public class TwinBee : MonoBehaviour
         }
 
         lives--;
+        playerAnimator.Play("takeDamage",0,0f);
+        livesDisplay.UpdateHearts(lives);
         if (lives == 0)
         {
             gameOverController.ShowPanelGameOver();
