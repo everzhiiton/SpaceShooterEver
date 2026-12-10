@@ -10,7 +10,14 @@ public class Enemy : MonoBehaviour
     [SerializeField] private float shotInterval = 2f;
     private float elapsedShotTime;
 
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
+    [Header("Puntos")]
+    [SerializeField] private int pointsOnDefeat = 100;
+    private TwinBee player;
+    private bool defeated;
+    public void Initialize(TwinBee player)
+    {
+        this.player = player; //le mando la referencia al player para poder asignarle los puntos cuando lo elimine. 
+    }
     void Start()
     {
         Destroy(gameObject, lifetime);
@@ -42,14 +49,31 @@ public class Enemy : MonoBehaviour
 
     private void OnTriggerEnter2D(Collider2D other)
     {
-        if (other.CompareTag("Player") && other.TryGetComponent<TwinBee>(out var player))
+        if(defeated)//para que no se ejecute el codigo de colision si ya fue derrotado.
         {
+            return;
+        }
+
+        if (other.CompareTag("PlayerShot"))
+        {
+            Defeat(true); //solo le doy puntos si fue derrotado por un disparo del jugador.
+        }
+        else if (other.CompareTag("Player"))//con el escudo le doy puntos al jugador, si no tiene escudo no le doy puntos.
+        {
+            bool shieldWasActive = player.IsShieldActive;
+            Defeat(shieldWasActive);
             player.TakeDamage();
-            Destroy(gameObject);
         }
-        if (other.CompareTag("PlayerShot")) //veo si el objeto que colisiona es el player o la bala del player que tienen el mismo tag
-        {            
-            Destroy(gameObject);
+    }
+    private void Defeat(bool awardPoints)
+    {
+        defeated = true;
+
+        if (awardPoints)
+        {
+            player.AddPoints(pointsOnDefeat);
         }
+
+        Destroy(gameObject);
     }
 }

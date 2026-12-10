@@ -6,9 +6,17 @@ using UnityEngine.InputSystem;
 public class TwinBee : MonoBehaviour
 {
     [Header("Properties")]
-    [SerializeField] private int lives = 3;
+    private const int MaxLives = 3;
+    [SerializeField] private int lives = MaxLives;
     [SerializeField] private LivesDisplay livesDisplay;
     [SerializeField] private GameOverController gameOverController;
+    [SerializeField] private ScoreDisplay scoreDisplay;
+
+    [Header("Shield")]
+    [SerializeField] private float shieldDuration = 5f;
+    private float shieldTimeRemaining;
+    [SerializeField] private GameObject shieldVisual;
+    public bool IsShieldActive => shieldTimeRemaining > 0f; //para saber si está activo o no el escudo
 
     [Header("Animation")]
     [SerializeField] private Animator playerAnimator;
@@ -61,6 +69,7 @@ public class TwinBee : MonoBehaviour
     void Start()
     {
         livesDisplay.UpdateHearts(lives);
+        shieldVisual.SetActive(false);
     }
 
     // Update is called once per frame
@@ -73,17 +82,47 @@ public class TwinBee : MonoBehaviour
         }
 
         transform.position += (Vector3)(rawMovement * speed) * Time.deltaTime;
-        
+
+        if (shieldTimeRemaining > 0f) //cada que agarra un escudo se renueva el tiempo que dura activado
+        {
+            shieldTimeRemaining = Mathf.Max(0f, shieldTimeRemaining - Time.deltaTime);
+
+            if (shieldTimeRemaining == 0f)
+            {
+                shieldVisual.SetActive(false); //lo desactivo al terminarse el tiempo del escudo
+            }
+        }
         //así no hacer
         //if(shot.action.WasPressedThisFrame())
         //{
         //    Debug.Log("Shot");
         //}
     }
+
+    #region PowerUps
+    public void ActivateShield()
+    {
+        shieldTimeRemaining = shieldDuration;
+        shieldVisual.SetActive(true); //muestro el visual del escudo
+        Debug.Log("Escudo activado.", this);
+    }
+    public bool TryRecoverLife()
+    {
+        if (lives <= 0 || lives >= MaxLives)
+        {
+            return false;
+        }
+
+        lives++;
+        livesDisplay.UpdateHearts(lives);
+        return true;
+    }
+    #endregion
+
     public void TakeDamage()
     {
-        if (lives <= 0)
-        {            
+        if (lives <= 0 || IsShieldActive)
+        {
             return;
         }
 
@@ -96,6 +135,12 @@ public class TwinBee : MonoBehaviour
         }
         //Debug.Log($"Vidas restantes: {lives}");
     }
+
+    public void AddPoints(int points)
+    {
+        scoreDisplay.AddPoints(points);
+    }
+
     private void OnDisable()
     {
         // Disable the input actions when the script is disabled
