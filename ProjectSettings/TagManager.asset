@@ -6,6 +6,7 @@ TagManager:
   tags:
   - PlayerShot
   - Enemy
+  - EnemyExit
   layers:
   - Default
   - TransparentFX

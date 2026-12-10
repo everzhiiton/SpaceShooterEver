@@ -14,6 +14,10 @@ public class Enemy : MonoBehaviour
     [SerializeField] private int pointsOnDefeat = 100;
     private TwinBee player;
     private bool defeated;
+    [Space()]
+    [Header("Effects")]
+    [SerializeField] private GameObject explosionPrefab;
+
     public void Initialize(TwinBee player)
     {
         this.player = player; //le mando la referencia al player para poder asignarle los puntos cuando lo elimine. 
@@ -53,13 +57,22 @@ public class Enemy : MonoBehaviour
         {
             return;
         }
-
+        
+        if (other.CompareTag("EnemyExit")) //primero compruebo si llegó al final, sino vemos si fue una bala o el mismo player quien lo eliminó
+        {
+            Instantiate(explosionPrefab, transform.position, Quaternion.identity);
+            Defeat(false);//osea no doy puntos
+            player.TakeDamage(ignoreShield: true);
+            return;
+        }
         if (other.CompareTag("PlayerShot"))
         {
+            Instantiate(explosionPrefab, transform.position, Quaternion.identity);
             Defeat(true); //solo le doy puntos si fue derrotado por un disparo del jugador.
         }
         else if (other.CompareTag("Player"))//con el escudo le doy puntos al jugador, si no tiene escudo no le doy puntos.
         {
+            Instantiate(explosionPrefab, transform.position, Quaternion.identity);
             bool shieldWasActive = player.IsShieldActive;
             Defeat(shieldWasActive);
             player.TakeDamage();

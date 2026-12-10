@@ -104,7 +104,7 @@ public class TwinBee : MonoBehaviour
     {
         shieldTimeRemaining = shieldDuration;
         shieldVisual.SetActive(true); //muestro el visual del escudo
-        Debug.Log("Escudo activado.", this);
+        //Debug.Log("Escudo activado.", this);
     }
     public bool TryRecoverLife()
     {
@@ -119,9 +119,9 @@ public class TwinBee : MonoBehaviour
     }
     #endregion
 
-    public void TakeDamage()
+    public void TakeDamage(bool ignoreShield = false) //lo de ignoreShield es para cuando el enemigo toca el extremo inferior
     {
-        if (lives <= 0 || IsShieldActive)
+        if (lives <= 0 || (IsShieldActive && !ignoreShield))
         {
             return;
         }
