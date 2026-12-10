@@ -33,6 +33,11 @@ public class TwinBee : MonoBehaviour
     private InputActionReference shot;
     [SerializeField]
     private InputActionReference bomb;
+
+    [Header("Bounds")]
+    [SerializeField] private Transform topLeft;
+    [SerializeField] private Transform bottomRight;
+
     private void Awake()
     {
         
@@ -81,7 +86,8 @@ public class TwinBee : MonoBehaviour
             mustShot = false;
         }
 
-        transform.position += (Vector3)(rawMovement * speed) * Time.deltaTime;
+        //transform.position += (Vector3)(rawMovement * speed) * Time.deltaTime; //old sin bounds
+        MovePlayer(); //restringe segun bounds
 
         if (shieldTimeRemaining > 0f) //cada que agarra un escudo se renueva el tiempo que dura activado
         {
@@ -97,6 +103,17 @@ public class TwinBee : MonoBehaviour
         //{
         //    Debug.Log("Shot");
         //}
+    }
+
+    private void MovePlayer()
+    {
+        Vector3 position = transform.position + (Vector3)(rawMovement * speed) * Time.deltaTime;
+
+        //limito la posicion del player para que no se salga de la pantalla segun los bounds
+        position.x = Mathf.Clamp(position.x, topLeft.position.x, bottomRight.position.x);
+        position.y = Mathf.Clamp(position.y, bottomRight.position.y, topLeft.position.y);
+
+        transform.position = position;
     }
 
     #region PowerUps
