@@ -13,15 +13,18 @@ public class Enemy : MonoBehaviour
     [Header("Puntos")]
     [SerializeField] private int pointsOnDefeat = 100;
     private TwinBee player;
+    private DifficultyManager difficultyManager;
     private bool defeated;
     [Space()]
     [Header("Effects")]
     [SerializeField] private GameObject explosionPrefab;
 
-    public void Initialize(TwinBee player)
+    public void Initialize(TwinBee player, DifficultyManager difficultyManager)
     {
-        this.player = player; //le mando la referencia al player para poder asignarle los puntos cuando lo elimine. 
+        this.player = player;
+        this.difficultyManager = difficultyManager;
     }
+
     void Start()
     {
         Destroy(gameObject, lifetime);
@@ -32,14 +35,20 @@ public class Enemy : MonoBehaviour
 
     void Update()
     {
-        transform.position += Vector3.up * Time.deltaTime * speed;
+        //transform.position += Vector3.up * Time.deltaTime * speed; //OLD no considera aumento velocidad
+
+        float currentSpeed = speed * difficultyManager.EnemySpeedMultiplier;
+        transform.position += Vector3.up * Time.deltaTime * currentSpeed;
+
         CountTimeToShot();
     }
     private void CountTimeToShot()
     {
         elapsedShotTime += Time.deltaTime;
 
-        if (elapsedShotTime >= shotInterval)
+        float currentShotInterval = shotInterval / difficultyManager.EnemyFireRateMultiplier;
+
+        if (elapsedShotTime >= currentShotInterval)
         {
             Fire();
             elapsedShotTime = 0f;
@@ -48,7 +57,11 @@ public class Enemy : MonoBehaviour
 
     private void Fire() //instancio una bala enemiga en la posicion designada.
     {
-        Instantiate(enemyShotPrefab, enemyShotPosition.position, Quaternion.identity);
+        //Instantiate(enemyShotPrefab, enemyShotPosition.position, Quaternion.identity); //OLD no considera aumento velocidad
+
+        GameObject spawnedShot = Instantiate(enemyShotPrefab, enemyShotPosition.position, Quaternion.identity);
+
+        spawnedShot.GetComponent<Shot>().MultiplySpeed(difficultyManager.EnemyBulletSpeedMultiplier); //ahora si considero el aumento de velolcidad
     }
 
     private void OnTriggerEnter2D(Collider2D other)
@@ -85,6 +98,7 @@ public class Enemy : MonoBehaviour
         if (awardPoints)
         {
             player.AddPoints(pointsOnDefeat);
+            difficultyManager.RegisterEnemyDefeat();
         }
 
         Destroy(gameObject);

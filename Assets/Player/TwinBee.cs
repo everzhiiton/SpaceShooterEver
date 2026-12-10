@@ -11,6 +11,7 @@ public class TwinBee : MonoBehaviour
     [SerializeField] private LivesDisplay livesDisplay;
     [SerializeField] private GameOverController gameOverController;
     [SerializeField] private ScoreDisplay scoreDisplay;
+    [SerializeField] private DifficultyManager difficultyManager;
 
     [Header("Shield")]
     [SerializeField] private float shieldDuration = 5f;
@@ -107,7 +108,11 @@ public class TwinBee : MonoBehaviour
 
     private void MovePlayer()
     {
-        Vector3 position = transform.position + (Vector3)(rawMovement * speed) * Time.deltaTime;
+        //Vector3 position = transform.position + (Vector3)(rawMovement * speed) * Time.deltaTime; //OLD sin auemnto de velocidad
+
+        //ahora considero el aumento de velocidad del player segun el nivel de dificultad actual
+        float currentSpeed = speed * difficultyManager.PlayerSpeedMultiplier;
+        Vector3 position = transform.position + (Vector3)(rawMovement * currentSpeed) * Time.deltaTime;
 
         //limito la posicion del player para que no se salga de la pantalla segun los bounds
         position.x = Mathf.Clamp(position.x, topLeft.position.x, bottomRight.position.x);

@@ -26,4 +26,9 @@ public class Shot : MonoBehaviour
             Destroy(gameObject);
         }
     }
+
+    public void MultiplySpeed(float multiplier)
+    {
+        speed *= multiplier;
+    }
 }
