@@ -25,6 +25,10 @@ public class TwinBee : MonoBehaviour
     [Header("Shot")]
     [SerializeField] private GameObject shotPrefab;
     [SerializeField] private Transform shotPosition;
+    [SerializeField] private AudioClip shotSound;
+    [SerializeField] private AudioClip hitSound;
+    [SerializeField] private AudioClip deathSound;
+    [SerializeField] private AudioClip missionStartSound;
 
     [Header("Input Actions")]
     [SerializeField]
@@ -55,12 +59,18 @@ public class TwinBee : MonoBehaviour
         move.action.canceled += OnMove;
         
         shot.action.started += OnShot;
+
+        GameAudio.PlayEffect(missionStartSound); //FX
     }
 
     bool mustShot = false;
     private void OnShot(InputAction.CallbackContext context)
     {
-        mustShot = true;
+        if (Time.timeScale > 0f && lives > 0) //primero verifico antes de permitirle disparar
+        {
+            mustShot = true;
+            GameAudio.PlayEffect(shotSound); //FX
+        }
     }
 
     Vector2 rawMovement;
@@ -81,7 +91,7 @@ public class TwinBee : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        if(mustShot && lives > 0)
+        if (mustShot && lives > 0 && Time.timeScale > 0f)
         {            
             Instantiate(shotPrefab, shotPosition.position, Quaternion.identity );
             mustShot = false;
@@ -149,11 +159,17 @@ public class TwinBee : MonoBehaviour
         }
 
         lives--;
+        
         playerAnimator.Play("takeDamage",0,0f);
         livesDisplay.UpdateHearts(lives);
         if (lives == 0)
         {
             gameOverController.ShowPanelGameOver();
+            GameAudio.PlayEffect(deathSound); //FX
+        }
+        else
+        {
+            GameAudio.PlayEffect(hitSound); //FX
         }
         //Debug.Log($"Vidas restantes: {lives}");
     }

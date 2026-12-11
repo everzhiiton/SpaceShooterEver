@@ -8,6 +8,7 @@ public class GameOverController : MonoBehaviour
     [SerializeField] private GameObject gameOverPanel;
     [SerializeField] private float restartDelay = 1f;
     private bool canRestart;
+    public bool IsGameOver => gameOverPanel.activeSelf; //para saber si el panel de Game Over está activo o no
 
     private void Start()
     {

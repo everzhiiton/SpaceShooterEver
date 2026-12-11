@@ -107,6 +107,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::LifePickUp
   lifetime: 6
+  pickupSound: {fileID: 8300000, guid: 602eafc7b486e424f8a2e9aa1959475c, type: 3}
 --- !u!58 &3493481096535397601
 CircleCollider2D:
   m_ObjectHideFlags: 0

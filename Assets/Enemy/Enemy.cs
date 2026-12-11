@@ -8,6 +8,7 @@ public class Enemy : MonoBehaviour
     [SerializeField] private GameObject enemyShotPrefab;
     [SerializeField] private Transform enemyShotPosition;
     [SerializeField] private float shotInterval = 2f;
+    [SerializeField] private AudioClip defeatSound;
     private float elapsedShotTime;
 
     [Header("Puntos")]
@@ -94,7 +95,7 @@ public class Enemy : MonoBehaviour
     private void Defeat(bool awardPoints)
     {
         defeated = true;
-
+        GameAudio.PlayEffect(defeatSound); //FX
         if (awardPoints)
         {
             player.AddPoints(pointsOnDefeat);

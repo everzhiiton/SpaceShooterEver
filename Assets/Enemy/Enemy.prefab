@@ -213,6 +213,7 @@ MonoBehaviour:
   enemyShotPrefab: {fileID: 4675203883754506664, guid: 68df55b7b40d18c418cb37b631f8c080, type: 3}
   enemyShotPosition: {fileID: 4594925702741658431}
   shotInterval: 2
+  defeatSound: {fileID: 8300000, guid: 1fa08494922088b46b3655427460fe26, type: 3}
   pointsOnDefeat: 100
   explosionPrefab: {fileID: 3284241555826246629, guid: d241411c858b60745b83ddf226a75b8f, type: 3}
 --- !u!50 &1122551012022467713
