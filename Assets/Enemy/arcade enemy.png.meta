@@ -1,0 +1,3421 @@
+fileFormatVersion: 2
+guid: 1c715b05dfde8b24582364fb228721bc
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -496767306139937036
+    second: arcade enemy_0
+  - first:
+      213: -3159608224831865185
+    second: arcade enemy_1
+  - first:
+      213: -3287189253738966801
+    second: arcade enemy_2
+  - first:
+      213: 8847011695197042697
+    second: arcade enemy_3
+  - first:
+      213: 886092632286587113
+    second: arcade enemy_4
+  - first:
+      213: 1629541024335605846
+    second: arcade enemy_5
+  - first:
+      213: 8594630346389696086
+    second: arcade enemy_6
+  - first:
+      213: -9062777526200627605
+    second: arcade enemy_7
+  - first:
+      213: -737076370270909845
+    second: arcade enemy_8
+  - first:
+      213: -5836023035398265339
+    second: arcade enemy_9
+  - first:
+      213: -8003735881299947500
+    second: arcade enemy_10
+  - first:
+      213: -820612943311331527
+    second: arcade enemy_11
+  - first:
+      213: 6790551986389341170
+    second: arcade enemy_12
+  - first:
+      213: -4874317290362709570
+    second: arcade enemy_13
+  - first:
+      213: -7192367247400112114
+    second: arcade enemy_14
+  - first:
+      213: -6822043160469466569
+    second: arcade enemy_15
+  - first:
+      213: -8897316211873070228
+    second: arcade enemy_16
+  - first:
+      213: -2424147138014797955
+    second: arcade enemy_17
+  - first:
+      213: -4110970135692568106
+    second: arcade enemy_18
+  - first:
+      213: 4437049406216878762
+    second: arcade enemy_19
+  - first:
+      213: 4988433447144656054
+    second: arcade enemy_20
+  - first:
+      213: 2956481558876316714
+    second: arcade enemy_21
+  - first:
+      213: -1818048019253968890
+    second: arcade enemy_22
+  - first:
+      213: -5303117586258182989
+    second: arcade enemy_23
+  - first:
+      213: -8617458425575749625
+    second: arcade enemy_24
+  - first:
+      213: -4824833489237453293
+    second: arcade enemy_25
+  - first:
+      213: -6664193234586125190
+    second: arcade enemy_26
+  - first:
+      213: 2415354339029750824
+    second: arcade enemy_27
+  - first:
+      213: 8683195997437082915
+    second: arcade enemy_28
+  - first:
+      213: 8211787518900592720
+    second: arcade enemy_29
+  - first:
+      213: -3669633839068418166
+    second: arcade enemy_30
+  - first:
+      213: -790086813897537698
+    second: arcade enemy_31
+  - first:
+      213: 7752386641621334903
+    second: arcade enemy_32
+  - first:
+      213: -8361459640416717693
+    second: arcade enemy_33
+  - first:
+      213: -7355954780567072919
+    second: arcade enemy_34
+  - first:
+      213: 5315213863865085936
+    second: arcade enemy_35
+  - first:
+      213: 6376329116017119832
+    second: arcade enemy_36
+  - first:
+      213: -3909818630711624987
+    second: arcade enemy_37
+  - first:
+      213: 8500291431960256172
+    second: arcade enemy_38
+  - first:
+      213: 3081441616777414253
+    second: arcade enemy_39
+  - first:
+      213: 4545166605138214243
+    second: arcade enemy_40
+  - first:
+      213: -2352257839272793435
+    second: arcade enemy_41
+  - first:
+      213: -2563975017278210345
+    second: arcade enemy_42
+  - first:
+      213: 7778278208990520491
+    second: arcade enemy_43
+  - first:
+      213: -5212940345326507603
+    second: arcade enemy_44
+  - first:
+      213: 117650881506094704
+    second: arcade enemy_45
+  - first:
+      213: -6269727103319005187
+    second: arcade enemy_46
+  - first:
+      213: 4769274227491001362
+    second: arcade enemy_47
+  - first:
+      213: -633782034030656489
+    second: arcade enemy_48
+  - first:
+      213: 3289172929363684344
+    second: arcade enemy_49
+  - first:
+      213: -960379822313287548
+    second: arcade enemy_50
+  - first:
+      213: 730302791953396538
+    second: arcade enemy_51
+  - first:
+      213: 2706507762488204461
+    second: arcade enemy_52
+  - first:
+      213: -1462484514935070378
+    second: arcade enemy_53
+  - first:
+      213: 8782057594749698868
+    second: arcade enemy_54
+  - first:
+      213: 5517015361162393803
+    second: arcade enemy_55
+  - first:
+      213: 7593704084416655483
+    second: arcade enemy_56
+  - first:
+      213: 4202281314565632773
+    second: arcade enemy_57
+  - first:
+      213: -8444658257379587981
+    second: arcade enemy_58
+  - first:
+      213: -4693435908511568190
+    second: arcade enemy_59
+  - first:
+      213: -3787715434472402512
+    second: arcade enemy_60
+  - first:
+      213: 6723680954050691880
+    second: arcade enemy_61
+  - first:
+      213: 2760125850569996105
+    second: arcade enemy_62
+  - first:
+      213: 7923280858860596913
+    second: arcade enemy_63
+  - first:
+      213: 5718831445424665482
+    second: arcade enemy_64
+  - first:
+      213: -5568929997844463081
+    second: arcade enemy_65
+  - first:
+      213: 1430451664508724766
+    second: arcade enemy_66
+  - first:
+      213: 8753061626756873728
+    second: arcade enemy_67
+  - first:
+      213: -2915635575748361191
+    second: arcade enemy_68
+  - first:
+      213: -3409928038525987153
+    second: arcade enemy_69
+  - first:
+      213: 8752340934568282793
+    second: arcade enemy_70
+  - first:
+      213: -1092369937922575913
+    second: arcade enemy_71
+  - first:
+      213: 5928456347217197855
+    second: arcade enemy_72
+  - first:
+      213: -7168458339702635137
+    second: arcade enemy_73
+  - first:
+      213: -1213863994277294290
+    second: arcade enemy_74
+  - first:
+      213: -7966936533244613142
+    second: arcade enemy_75
+  - first:
+      213: -2627193772683231810
+    second: arcade enemy_76
+  - first:
+      213: -702597448284567916
+    second: arcade enemy_77
+  - first:
+      213: 6733048066833116927
+    second: arcade enemy_78
+  - first:
+      213: 2425408596423046936
+    second: arcade enemy_79
+  - first:
+      213: 7733461636670266574
+    second: arcade enemy_80
+  - first:
+      213: 3943361367390801838
+    second: arcade enemy_81
+  - first:
+      213: 5622563467508233697
+    second: arcade enemy_82
+  - first:
+      213: 6913770856114023339
+    second: arcade enemy_83
+  - first:
+      213: -8431679413135827345
+    second: arcade enemy_84
+  - first:
+      213: -8744809112891328276
+    second: arcade enemy_85
+  - first:
+      213: 1205467929477146680
+    second: arcade enemy_86
+  - first:
+      213: -7261527431864082057
+    second: arcade enemy_87
+  - first:
+      213: -5299491682178270964
+    second: arcade enemy_88
+  - first:
+      213: 304149499684385282
+    second: arcade enemy_89
+  - first:
+      213: -5768741502935916662
+    second: arcade enemy_90
+  - first:
+      213: 6616071266409709243
+    second: arcade enemy_91
+  - first:
+      213: -2595623474258762282
+    second: arcade enemy_92
+  - first:
+      213: 4636891279358316304
+    second: arcade enemy_93
+  - first:
+      213: 8360625786846051995
+    second: arcade enemy_94
+  - first:
+      213: -8686055638651752564
+    second: arcade enemy_95
+  - first:
+      213: -6479041413887380474
+    second: arcade enemy_96
+  - first:
+      213: 2921529917928247644
+    second: arcade enemy_97
+  - first:
+      213: 7143805221126850147
+    second: arcade enemy_98
+  - first:
+      213: -6473940569300874200
+    second: arcade enemy_99
+  - first:
+      213: 1364588436153925541
+    second: arcade enemy_100
+  - first:
+      213: 8896801163816107485
+    second: arcade enemy_101
+  - first:
+      213: -6206007409233362127
+    second: arcade enemy_102
+  - first:
+      213: -5305331296068079174
+    second: arcade enemy_103
+  - first:
+      213: 1374001364787089932
+    second: arcade enemy_104
+  - first:
+      213: 3190315034616582629
+    second: arcade enemy_105
+  - first:
+      213: 6220730753223940167
+    second: arcade enemy_106
+  - first:
+      213: 3116683913158897670
+    second: arcade enemy_107
+  - first:
+      213: -8894219807276206780
+    second: arcade enemy_108
+  - first:
+      213: 4621485339040250095
+    second: arcade enemy_109
+  - first:
+      213: -6260479589680313759
+    second: arcade enemy_110
+  - first:
+      213: -4998959425378127786
+    second: arcade enemy_111
+  - first:
+      213: -5345961949728960708
+    second: arcade enemy_112
+  - first:
+      213: -8707856557060822093
+    second: arcade enemy_113
+  - first:
+      213: -7159997286823972637
+    second: arcade enemy_114
+  - first:
+      213: -5029624395617348849
+    second: arcade enemy_115
+  - first:
+      213: -6669815740856029677
+    second: arcade enemy_116
+  - first:
+      213: 6837596101546450627
+    second: arcade enemy_117
+  - first:
+      213: 6903505922436274371
+    second: arcade enemy_118
+  - first:
+      213: 2245580570848232210
+    second: arcade enemy_119
+  - first:
+      213: -8840172750105081666
+    second: arcade enemy_120
+  - first:
+      213: 293599895957170636
+    second: arcade enemy_121
+  - first:
+      213: 3902553126685896777
+    second: arcade enemy_122
+  - first:
+      213: 7569712019119383094
+    second: arcade enemy_123
+  - first:
+      213: 4678243756657334118
+    second: arcade enemy_124
+  - first:
+      213: 9207948984382716529
+    second: arcade enemy_125
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: arcade enemy_0
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 299
+        width: 43
+        height: 41
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f6508d54c02b19f0800000000000000
+      internalID: -496767306139937036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcade enemy_1
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 298
+        width: 43
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9e7e715f01d624d0800000000000000
+      internalID: -3159608224831865185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcade enemy_2
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 299
+        width: 43
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe0586d3ace8162d0800000000000000
+      internalID: -3287189253738966801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcade enemy_3
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 299
+        width: 42
+        height: 42
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90832f76346e6ca70800000000000000
+      internalID: 8847011695197042697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcade enemy_4
+      rect:
+        serializedVersion: 2
+        x: 186
+        y: 300
+        width: 41
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e86889ed880c4c00800000000000000
+      internalID: 886092632286587113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcade enemy_5
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 300
+        width: 40
+        height: 41
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 650337e8dea4d9610800000000000000
+      internalID: 1629541024335605846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcade enemy_6
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 300
+        width: 38
+        height: 41
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65ea95483c2464770800000000000000
+      internalID: 8594630346389696086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcade enemy_7
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 300
+        width: 36
+        height: 41
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6e0b684bdb8a3280800000000000000
+      internalID: -9062777526200627605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcade enemy_8
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 300
+        width: 39
+        height: 41
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6a0ba942f065c5f0800000000000000
+      internalID: -737076370270909845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcade enemy_9
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 300
+        width: 41
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 506e61a48f7420fa0800000000000000
+      internalID: -5836023035398265339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcade enemy_10
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 245
+        width: 39
+        height: 45
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 410911f1f940de090800000000000000
+      internalID: -8003735881299947500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcade enemy_11
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 245
+        width: 41
+        height: 45
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93f17d730e89c94f0800000000000000
+      internalID: -820612943311331527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcade enemy_12
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 245
+        width: 43
+        height: 45
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f35f81cd03ec3e50800000000000000
+      internalID: 6790551986389341170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcade enemy_13
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 245
+        width: 40
+        height: 45
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb9d269ef32fa5cb0800000000000000
+      internalID: -4874317290362709570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcade enemy_14
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 245
+        width: 39
+        height: 45
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e00ff8468149f2c90800000000000000
+      internalID: -7192367247400112114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcade enemy_15
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 245
+        width: 39
+        height: 45
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73295d9e3eb3351a0800000000000000
+      internalID: -6822043160469466569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcade enemy_16
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 245
+        width: 40
+        height: 45
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c634bf89b02668480800000000000000
+      internalID: -8897316211873070228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcade enemy_17
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 245
+        width: 40
+        height: 45
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7f195b8503bb5ed0800000000000000
+      internalID: -2424147138014797955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcade enemy_18
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 245
+        width: 39
+        height: 45
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d91ec34176e2f6c0800000000000000
+      internalID: -4110970135692568106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcade enemy_19
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 250
+        width: 40
+        height: 45
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aaa3a6c2de0939d30800000000000000
+      internalID: 4437049406216878762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcade enemy_20
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 197
+        width: 51
+        height: 45
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bc0cb25ac97a3540800000000000000
+      internalID: 4988433447144656054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcade enemy_21
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 197
+        width: 53
+        height: 44
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a24e0dd4058870920800000000000000
+      internalID: 2956481558876316714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcade enemy_22
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 191
+        width: 47
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 600c3cb75fef4c6e0800000000000000
+      internalID: -1818048019253968890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcade enemy_23
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 187
+        width: 40
+        height: 49
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bc34f407aa8766b0800000000000000
+      internalID: -5303117586258182989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcade enemy_24
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 187
+        width: 40
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7084cdc1833a86880800000000000000
+      internalID: -8617458425575749625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcade enemy_25
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 187
+        width: 49
+        height: 45
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 316d79d218fba0db0800000000000000
+      internalID: -4824833489237453293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcade enemy_26
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 188
+        width: 50
+        height: 44
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7cbee1cf870483a0800000000000000
+      internalID: -6664193234586125190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcade enemy_27
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 190
+        width: 45
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 824119869ff058120800000000000000
+      internalID: 2415354339029750824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcade enemy_28
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 193
+        width: 39
+        height: 49
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32db45e01c8e08870800000000000000
+      internalID: 8683195997437082915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcade enemy_29
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 137
+        width: 42
+        height: 42
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0506e039d3126f170800000000000000
+      internalID: 8211787518900592720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcade enemy_30
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 135
+        width: 43
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8fe2964777d21dc0800000000000000
+      internalID: -3669633839068418166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcade enemy_31
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 137
+        width: 46
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e57cae39a3c0905f0800000000000000
+      internalID: -790086813897537698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcade enemy_32
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 136
+        width: 44
+        height: 45
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77bb25f9392069b60800000000000000
+      internalID: 7752386641621334903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcade enemy_33
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 136
+        width: 41
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 384323902c026fb80800000000000000
+      internalID: -8361459640416717693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcade enemy_34
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 136
+        width: 34
+        height: 45
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96f8670c9166ae990800000000000000
+      internalID: -7355954780567072919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcade enemy_35
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 136
+        width: 32
+        height: 45
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ffe8e419de63c940800000000000000
+      internalID: 5315213863865085936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcade enemy_36
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 137
+        width: 31
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8525e2b3c854d7850800000000000000
+      internalID: 6376329116017119832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcade enemy_37
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 137
+        width: 28
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5eaba34aba88db9c0800000000000000
+      internalID: -3909818630711624987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcade enemy_38
+      rect:
+        serializedVersion: 2
+        x: 371
+        y: 135
+        width: 30
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cae9949550a17f570800000000000000
+      internalID: 8500291431960256172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcade enemy_39
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 133
+        width: 30
+        height: 51
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d668f1403da73ca20800000000000000
+      internalID: 3081441616777414253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcade enemy_40
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 77
+        width: 33
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36d3b3032fca31f30800000000000000
+      internalID: 4545166605138214243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcade enemy_41
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 77
+        width: 33
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5aa640e35f91b5fd0800000000000000
+      internalID: -2352257839272793435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcade enemy_42
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 77
+        width: 29
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7def72a6e4eea6cd0800000000000000
+      internalID: -2563975017278210345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcade enemy_43
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 78
+        width: 31
+        height: 51
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba4aa0be1def1fb60800000000000000
+      internalID: 7778278208990520491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcade enemy_44
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 79
+        width: 35
+        height: 49
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da9e281106ae7a7b0800000000000000
+      internalID: -5212940345326507603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcade enemy_45
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 80
+        width: 37
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07eaea77adaf1a100800000000000000
+      internalID: 117650881506094704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcade enemy_46
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 81
+        width: 38
+        height: 45
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df728000b647df8a0800000000000000
+      internalID: -6269727103319005187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcade enemy_47
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 82
+        width: 37
+        height: 45
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 214d60624addf2240800000000000000
+      internalID: 4769274227491001362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcade enemy_48
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 85
+        width: 42
+        height: 41
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7140494199a5437f0800000000000000
+      internalID: -633782034030656489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcade enemy_49
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 106
+        width: 21
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fbad8b3a5d75ad20800000000000000
+      internalID: 3289172929363684344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcade enemy_50
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 87
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4805091d3ab0ca2f0800000000000000
+      internalID: -960379822313287548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcade enemy_51
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 31
+        width: 28
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a33bbdc158e822a00800000000000000
+      internalID: 730302791953396538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcade enemy_52
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 31
+        width: 28
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dac52f468727f8520800000000000000
+      internalID: 2706507762488204461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcade enemy_53
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 31
+        width: 28
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65129cd051634bbe0800000000000000
+      internalID: -1462484514935070378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcade enemy_54
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 31
+        width: 28
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 433c3146ad220e970800000000000000
+      internalID: 8782057594749698868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcade enemy_55
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 18
+        width: 5
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc835769d30609c40800000000000000
+      internalID: 5517015361162393803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcade enemy_56
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 18
+        width: 4
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b707611b1a1426960800000000000000
+      internalID: 7593704084416655483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcade enemy_57
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 18
+        width: 4
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50332f84790815a30800000000000000
+      internalID: 4202281314565632773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcade enemy_58
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 18
+        width: 4
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 378025f7e0c8eca80800000000000000
+      internalID: -8444658257379587981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcade enemy_59
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 18
+        width: 4
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ceea1978e09ddeb0800000000000000
+      internalID: -4693435908511568190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcade enemy_60
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 18
+        width: 4
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b1120a61e45f6bc0800000000000000
+      internalID: -3787715434472402512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcade enemy_61
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 16
+        width: 4
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 823404144305f4d50800000000000000
+      internalID: 6723680954050691880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcade enemy_62
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 18
+        width: 9
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 947f89a56dfed4620800000000000000
+      internalID: 2760125850569996105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcade enemy_63
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 18
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bea90836f525fd60800000000000000
+      internalID: 7923280858860596913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcade enemy_64
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 18
+        width: 4
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a83fed266ee5d5f40800000000000000
+      internalID: 5718831445424665482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcade enemy_65
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 18
+        width: 7
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 712c6732caf27b2b0800000000000000
+      internalID: -5568929997844463081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcade enemy_66
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 18
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e16a863c53cf9d310800000000000000
+      internalID: 1430451664508724766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcade enemy_67
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 18
+        width: 4
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00e32ff7c2f197970800000000000000
+      internalID: 8753061626756873728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcade enemy_68
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 18
+        width: 4
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 914070d34e49987d0800000000000000
+      internalID: -2915635575748361191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcade enemy_69
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 18
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa6930af3808da0d0800000000000000
+      internalID: -3409928038525987153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcade enemy_70
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 18
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9aa8d0645bf867970800000000000000
+      internalID: 8752340934568282793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcade enemy_71
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 18
+        width: 4
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d13fce345f17d0f0800000000000000
+      internalID: -1092369937922575913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcade enemy_72
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 16
+        width: 4
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1b7a4233ab164250800000000000000
+      internalID: 5928456347217197855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcade enemy_73
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 18
+        width: 13
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7586d2ce15848c90800000000000000
+      internalID: -7168458339702635137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcade enemy_74
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 18
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2f0777e02d772fe0800000000000000
+      internalID: -1213863994277294290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcade enemy_75
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 16
+        width: 4
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aed6fd30f61cf6190800000000000000
+      internalID: -7966936533244613142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcade enemy_76
+      rect:
+        serializedVersion: 2
+        x: 236
+        y: 16
+        width: 4
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebdf817ee255a8bd0800000000000000
+      internalID: -2627193772683231810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcade enemy_77
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 18
+        width: 4
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49607e2e75fdf36f0800000000000000
+      internalID: -702597448284567916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcade enemy_78
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 18
+        width: 4
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffee7372b87907d50800000000000000
+      internalID: 6733048066833116927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcade enemy_79
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 18
+        width: 4
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81779f0a448c8a120800000000000000
+      internalID: 2425408596423046936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcade enemy_80
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 16
+        width: 4
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecc97d98266c25b60800000000000000
+      internalID: 7733461636670266574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcade enemy_81
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 18
+        width: 7
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eafc3545542a9b630800000000000000
+      internalID: 3943361367390801838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcade enemy_82
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 17
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e5baef1fab570e40800000000000000
+      internalID: 5622563467508233697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcade enemy_83
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 18
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: babef1186f5a2ff50800000000000000
+      internalID: 6913770856114023339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcade enemy_84
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 18
+        width: 4
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6e90182f38acfa80800000000000000
+      internalID: -8431679413135827345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcade enemy_85
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 16
+        width: 4
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce8738d917234a680800000000000000
+      internalID: -8744809112891328276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcade enemy_86
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 18
+        width: 7
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8386c9ce1beaab010800000000000000
+      internalID: 1205467929477146680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcade enemy_87
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 18
+        width: 4
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 771acf0264fd93b90800000000000000
+      internalID: -7261527431864082057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcade enemy_88
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 18
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0970a9946c6476b0800000000000000
+      internalID: -5299491682178270964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcade enemy_89
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 18
+        width: 8
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 202fc47cb5e883400800000000000000
+      internalID: 304149499684385282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcade enemy_90
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 16
+        width: 4
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8f937cca2051ffa0800000000000000
+      internalID: -5768741502935916662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcade enemy_91
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 18
+        width: 4
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbef40b63c101db50800000000000000
+      internalID: 6616071266409709243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcade enemy_92
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 18
+        width: 4
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d5242ec33e7afbd0800000000000000
+      internalID: -2595623474258762282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcade enemy_93
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 18
+        width: 4
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01f42402d0c895040800000000000000
+      internalID: 4636891279358316304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcade enemy_94
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 6
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9efdec4bd8e60470800000000000000
+      internalID: 8360625786846051995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcade enemy_95
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 6
+        width: 4
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8f22e6da6ee47780800000000000000
+      internalID: -8686055638651752564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcade enemy_96
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 4
+        width: 4
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 604b2385922d516a0800000000000000
+      internalID: -6479041413887380474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcade enemy_97
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 4
+        width: 4
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c511ace3bfb5b8820800000000000000
+      internalID: 2921529917928247644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcade enemy_98
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 4
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 366c8d5cff4e32360800000000000000
+      internalID: 7143805221126850147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcade enemy_99
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 6
+        width: 4
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82cc4d54a51f726a0800000000000000
+      internalID: -6473940569300874200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcade enemy_100
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 6
+        width: 4
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5af7f89e3fdffe210800000000000000
+      internalID: 1364588436153925541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcade enemy_101
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 6
+        width: 5
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddd7a8e6589c77b70800000000000000
+      internalID: 8896801163816107485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcade enemy_102
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 6
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13304336425dfd9a0800000000000000
+      internalID: -6206007409233362127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcade enemy_103
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 6
+        width: 5
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab1791a8b4daf56b0800000000000000
+      internalID: -5305331296068079174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcade enemy_104
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 6
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c02590526fe611310800000000000000
+      internalID: 1374001364787089932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcade enemy_105
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 6
+        width: 4
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e1d8e7fe96464c20800000000000000
+      internalID: 3190315034616582629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcade enemy_106
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 4
+        width: 4
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 748d24549a9745650800000000000000
+      internalID: 6220730753223940167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcade enemy_107
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 6
+        width: 7
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 600b201918fa04b20800000000000000
+      internalID: 3116683913158897670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcade enemy_108
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 6
+        width: 4
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 445fe097532619480800000000000000
+      internalID: -8894219807276206780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcade enemy_109
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 6
+        width: 16
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe87b202e60d22040800000000000000
+      internalID: 4621485339040250095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcade enemy_110
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 6
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16a858d8bfe4e19a0800000000000000
+      internalID: -6260479589680313759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcade enemy_111
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 6
+        width: 8
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 650feb363e020aab0800000000000000
+      internalID: -4998959425378127786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcade enemy_112
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 6
+        width: 4
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3f86ab4ee35fc5b0800000000000000
+      internalID: -5345961949728960708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcade enemy_113
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 6
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bb6559f89a772780800000000000000
+      internalID: -8707856557060822093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcade enemy_114
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 6
+        width: 4
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e0b816276492ac90800000000000000
+      internalID: -7159997286823972637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcade enemy_115
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 6
+        width: 4
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f03d691a24f233ab0800000000000000
+      internalID: -5029624395617348849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcade enemy_116
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 6
+        width: 4
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31ea7f00ced0073a0800000000000000
+      internalID: -6669815740856029677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcade enemy_117
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 6
+        width: 4
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ce954e5d6504ee50800000000000000
+      internalID: 6837596101546450627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcade enemy_118
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 6
+        width: 4
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c89e936f0e2ecf50800000000000000
+      internalID: 6903505922436274371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcade enemy_119
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 6
+        width: 4
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2138defa1a7e92f10800000000000000
+      internalID: 2245580570848232210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcade enemy_120
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 6
+        width: 4
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb806e498b5615580800000000000000
+      internalID: -8840172750105081666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcade enemy_121
+      rect:
+        serializedVersion: 2
+        x: 307
+        y: 6
+        width: 4
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc96e90cc83131400800000000000000
+      internalID: 293599895957170636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcade enemy_122
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 6
+        width: 4
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 940f3316467a82630800000000000000
+      internalID: 3902553126685896777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcade enemy_123
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 6
+        width: 4
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 632ad9fa9f40d0960800000000000000
+      internalID: 7569712019119383094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcade enemy_124
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 6
+        width: 4
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 667df3809e57ce040800000000000000
+      internalID: 4678243756657334118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arcade enemy_125
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 4
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17afc04c0d439cf70800000000000000
+      internalID: 9207948984382716529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: dc751cd2a674d4b4b92b69eb5274878b
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      arcade enemy_0: -496767306139937036
+      arcade enemy_1: -3159608224831865185
+      arcade enemy_10: -8003735881299947500
+      arcade enemy_100: 1364588436153925541
+      arcade enemy_101: 8896801163816107485
+      arcade enemy_102: -6206007409233362127
+      arcade enemy_103: -5305331296068079174
+      arcade enemy_104: 1374001364787089932
+      arcade enemy_105: 3190315034616582629
+      arcade enemy_106: 6220730753223940167
+      arcade enemy_107: 3116683913158897670
+      arcade enemy_108: -8894219807276206780
+      arcade enemy_109: 4621485339040250095
+      arcade enemy_11: -820612943311331527
+      arcade enemy_110: -6260479589680313759
+      arcade enemy_111: -4998959425378127786
+      arcade enemy_112: -5345961949728960708
+      arcade enemy_113: -8707856557060822093
+      arcade enemy_114: -7159997286823972637
+      arcade enemy_115: -5029624395617348849
+      arcade enemy_116: -6669815740856029677
+      arcade enemy_117: 6837596101546450627
+      arcade enemy_118: 6903505922436274371
+      arcade enemy_119: 2245580570848232210
+      arcade enemy_12: 6790551986389341170
+      arcade enemy_120: -8840172750105081666
+      arcade enemy_121: 293599895957170636
+      arcade enemy_122: 3902553126685896777
+      arcade enemy_123: 7569712019119383094
+      arcade enemy_124: 4678243756657334118
+      arcade enemy_125: 9207948984382716529
+      arcade enemy_13: -4874317290362709570
+      arcade enemy_14: -7192367247400112114
+      arcade enemy_15: -6822043160469466569
+      arcade enemy_16: -8897316211873070228
+      arcade enemy_17: -2424147138014797955
+      arcade enemy_18: -4110970135692568106
+      arcade enemy_19: 4437049406216878762
+      arcade enemy_2: -3287189253738966801
+      arcade enemy_20: 4988433447144656054
+      arcade enemy_21: 2956481558876316714
+      arcade enemy_22: -1818048019253968890
+      arcade enemy_23: -5303117586258182989
+      arcade enemy_24: -8617458425575749625
+      arcade enemy_25: -4824833489237453293
+      arcade enemy_26: -6664193234586125190
+      arcade enemy_27: 2415354339029750824
+      arcade enemy_28: 8683195997437082915
+      arcade enemy_29: 8211787518900592720
+      arcade enemy_3: 8847011695197042697
+      arcade enemy_30: -3669633839068418166
+      arcade enemy_31: -790086813897537698
+      arcade enemy_32: 7752386641621334903
+      arcade enemy_33: -8361459640416717693
+      arcade enemy_34: -7355954780567072919
+      arcade enemy_35: 5315213863865085936
+      arcade enemy_36: 6376329116017119832
+      arcade enemy_37: -3909818630711624987
+      arcade enemy_38: 8500291431960256172
+      arcade enemy_39: 3081441616777414253
+      arcade enemy_4: 886092632286587113
+      arcade enemy_40: 4545166605138214243
+      arcade enemy_41: -2352257839272793435
+      arcade enemy_42: -2563975017278210345
+      arcade enemy_43: 7778278208990520491
+      arcade enemy_44: -5212940345326507603
+      arcade enemy_45: 117650881506094704
+      arcade enemy_46: -6269727103319005187
+      arcade enemy_47: 4769274227491001362
+      arcade enemy_48: -633782034030656489
+      arcade enemy_49: 3289172929363684344
+      arcade enemy_5: 1629541024335605846
+      arcade enemy_50: -960379822313287548
+      arcade enemy_51: 730302791953396538
+      arcade enemy_52: 2706507762488204461
+      arcade enemy_53: -1462484514935070378
+      arcade enemy_54: 8782057594749698868
+      arcade enemy_55: 5517015361162393803
+      arcade enemy_56: 7593704084416655483
+      arcade enemy_57: 4202281314565632773
+      arcade enemy_58: -8444658257379587981
+      arcade enemy_59: -4693435908511568190
+      arcade enemy_6: 8594630346389696086
+      arcade enemy_60: -3787715434472402512
+      arcade enemy_61: 6723680954050691880
+      arcade enemy_62: 2760125850569996105
+      arcade enemy_63: 7923280858860596913
+      arcade enemy_64: 5718831445424665482
+      arcade enemy_65: -5568929997844463081
+      arcade enemy_66: 1430451664508724766
+      arcade enemy_67: 8753061626756873728
+      arcade enemy_68: -2915635575748361191
+      arcade enemy_69: -3409928038525987153
+      arcade enemy_7: -9062777526200627605
+      arcade enemy_70: 8752340934568282793
+      arcade enemy_71: -1092369937922575913
+      arcade enemy_72: 5928456347217197855
+      arcade enemy_73: -7168458339702635137
+      arcade enemy_74: -1213863994277294290
+      arcade enemy_75: -7966936533244613142
+      arcade enemy_76: -2627193772683231810
+      arcade enemy_77: -702597448284567916
+      arcade enemy_78: 6733048066833116927
+      arcade enemy_79: 2425408596423046936
+      arcade enemy_8: -737076370270909845
+      arcade enemy_80: 7733461636670266574
+      arcade enemy_81: 3943361367390801838
+      arcade enemy_82: 5622563467508233697
+      arcade enemy_83: 6913770856114023339
+      arcade enemy_84: -8431679413135827345
+      arcade enemy_85: -8744809112891328276
+      arcade enemy_86: 1205467929477146680
+      arcade enemy_87: -7261527431864082057
+      arcade enemy_88: -5299491682178270964
+      arcade enemy_89: 304149499684385282
+      arcade enemy_9: -5836023035398265339
+      arcade enemy_90: -5768741502935916662
+      arcade enemy_91: 6616071266409709243
+      arcade enemy_92: -2595623474258762282
+      arcade enemy_93: 4636891279358316304
+      arcade enemy_94: 8360625786846051995
+      arcade enemy_95: -8686055638651752564
+      arcade enemy_96: -6479041413887380474
+      arcade enemy_97: 2921529917928247644
+      arcade enemy_98: 7143805221126850147
+      arcade enemy_99: -6473940569300874200
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -30,6 +30,7 @@ public class Enemy : MonoBehaviour
     {
         Destroy(gameObject, lifetime);
         elapsedShotTime = 0f;
+        Fire();
     }
 
     // Update is called once per frame
